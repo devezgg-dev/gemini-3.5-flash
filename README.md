@@ -1,7 +1,7 @@
 # ⚡ Gemini 3.5 Flash: The Ultimate Speed Demon for Agents & Coding
 
 > **"Frontier Intelligence with Action"**
-> Delivering Pro-level performance at Flash-tier speed and cost. Meet Google's latest game-changer, Gemini 3.5 Flash.
+> (I am looking for someone to edit this page together.)
 
 ---
 
